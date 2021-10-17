@@ -8,6 +8,12 @@
 sudo apt install puppet-master
 ```
 
+## Firewall rules
+
+```
+sudo ufw allow proto tcp from <CLIENT_IP> port 8140
+```
+
 ## Puppet configuration
 
 ```
@@ -34,12 +40,6 @@ modulepath=/etc/puppet/modules
 
 ```bash
 sudo apt install puppet
-```
-
-## Firewall rules
-
-``̀`
-sudo ufw allow proto tcp from <CLIENT_IP> port 8140
 ```
 
 ## Certificate asking
