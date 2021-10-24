@@ -31,9 +31,27 @@ pip3 install mysqlclient
 
 # SQLAlchemy
 
+## Install python library
 ```bash
 pip3 install SQLAlchemy
 ```
+
+## Model configuration
+
+### User role implementation
+
+```python
+#!/usr/bin/python3
+from sqlalchemy import JSON
+# ...
+class User
+    # ...
+    roles = Column(JSON, default=['ROLE_USER'])
+```
+
+## Tips
+
+### Jointure
 
 # Flask
 
