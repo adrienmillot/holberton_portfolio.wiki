@@ -44,7 +44,7 @@ pip3 install SQLAlchemy
 #!/usr/bin/python3
 from sqlalchemy import JSON
 # ...
-class User
+class User:
     # ...
     roles = Column(JSON, default=['ROLE_USER'])
 ```
