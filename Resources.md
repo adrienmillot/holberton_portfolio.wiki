@@ -6,6 +6,12 @@
 sudo apt-get install python3
 ```
 
+## Install pip
+
+```bash
+sudo apt-get install python3-pip
+```
+
 # MySQL
 
 ## Install MySQL
