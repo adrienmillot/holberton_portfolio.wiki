@@ -29,7 +29,7 @@ sudo apt-get install zlib1g-dev
 pip3 install mysqlclient
 ```
 
-# SQLAlchemy
+# [SQLAlchemy](SQLAlchemy)
 
 # Flask
 
