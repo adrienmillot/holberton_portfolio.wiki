@@ -51,7 +51,36 @@ class User:
 
 ## Tips
 
+### Select a specific
+
+```python
+```
+
 ### Jointure
+
+*Case*:
+
+```python
+#!/usr/bin/python3
+import Table1
+import Table2
+#...
+query = session.query(Table1).join(Table2)
+#...
+```
+
+### Subquery
+
+*Case*:
+
+```python
+#!/usr/bin/python3
+import Table1
+import Table2
+#...
+subquery = session.query(Table1).join(Table2).subquery()
+query = session.query(Table3).filter(subquery)
+```
 
 # Flask
 
