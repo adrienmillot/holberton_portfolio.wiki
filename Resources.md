@@ -20,7 +20,7 @@ sudo apt-get install python3-pip
 sudo apt-get install mysql-server
 ```
 
-## Install python libraries
+## Install python library
 
 ```bash
 sudo apt-get install python3-dev
